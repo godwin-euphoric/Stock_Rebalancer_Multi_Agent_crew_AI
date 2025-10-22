@@ -3,3 +3,4 @@ dotenv
 crewai
 yfinance
 crewai[tools]
+litellm
